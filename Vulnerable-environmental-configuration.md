@@ -11,4 +11,5 @@ A file format is YAML.
 *  [[reload|module: reload]]
 *  [[software|module: software]]
 *  [[setting|module: setting]]
-*  caution
+*  [[caution|module: caution]]
+*  report
