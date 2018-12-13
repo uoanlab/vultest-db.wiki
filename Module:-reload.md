@@ -5,7 +5,7 @@ Configure of a restart. Vulnerable environment restarts after finishing configur
 
 |Parameter|Necessary|type|Description|
 |:-------:|:-------:|:--:|:--------|
-|reload|no||Configure of restarting vulnerable environment.|
+|reload|yes||Configure of restarting vulnerable environment.|
 
 ## Example
 ~~~
