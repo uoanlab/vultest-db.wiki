@@ -1,0 +1,15 @@
+## Synopsis
+
+## Parameters
+|Parameter|Description|
+|:-------:|:----------|
+|cve      |CVE of creating vulnerable environment|
+
+## Example
+~~~
+# Case CVE-2016-4557
+cve: CVE-2016-6271
+
+# Case CVE-2014-6271
+cve: CVE-2014-6271
+~~~ 
