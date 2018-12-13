@@ -5,7 +5,7 @@ Setting a [[special configuration|special configuration]] to vulnerable environm
 
 |Parameter|Necessary|type|Description|
 |:-------:|:-------:|:--:|:--------|
-|setting|no||Path of special configuration.|
+|setting|yes||Path of special configuration.|
 
 ## Example
 ~~~
