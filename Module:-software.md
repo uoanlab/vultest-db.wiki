@@ -11,3 +11,38 @@ Software to install with a vulnerable environment
 |src_dir|no||Path to install source code of the software. If you do not decide path, src_dir is false. <br> If os_depend is false, src_dir is Necessary.|
 
 ## Available software
+|Name of software|
+|:---------------|
+|All apt pachage|
+|All yum pachage|
+|apache-httpd|
+|orientdb|
+|ruby|
+|rails|
+
+If you do not find software which you want to use, I hope that you send issue. I can increase the variety of software.
+
+## Example
+~~~
+# Update kernel to 4.4.0-21-generic and install libfuse-dev and pkg-config
+software:
+  - name: linux-image
+    version: 4.4.0-21-generic
+    os_depend: true
+    affect_kernel: true
+  - name: libfuse-dev
+    os_depend: true
+  - name: pkg-config
+    os_depend: true
+
+# Install unzip, java-1.8.0 and orientdb
+software:
+  - name: unzip
+    os_depend: true
+  - name: java-1.8.0-openjdk.x86_64
+    os_depend: true
+  - name: orientdb
+    version: 2.2.20
+    os_depend: false
+    src_dir: /usr/loacl/src
+~~~
