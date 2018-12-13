@@ -5,7 +5,7 @@ CVE of creating a vulnerable environment.
 
 |Parameter|Necessary|type|Description|
 |:-------:|:-------:|:--:|:--------|
-|cve|true||CVE of creating vulnerable environment|
+|cve|yes||CVE of creating vulnerable environment|
 
 ## Example
 ~~~
