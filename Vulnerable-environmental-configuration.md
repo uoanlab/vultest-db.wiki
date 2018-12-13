@@ -5,7 +5,7 @@ File format is YAML.
 <img width="636" alt="config_env" src="https://user-images.githubusercontent.com/19908215/49932247-e5cde800-ff0b-11e8-881a-979d3c8a07b8.png">
 
 # All module
-*  cve
+*  [[cve|home]]
 *  attack_vector
 *  os
 *  software
