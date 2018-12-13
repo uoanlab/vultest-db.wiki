@@ -1,5 +1,5 @@
 ## Synopsis
-Special configuration.
+Setting a [[special configuration|special configuration]] to vulnerable environmnet.
 
 ## Parameters
 
