@@ -1,5 +1,5 @@
 ## Synopsis
-Configure of restart
+Configure of a restart. Vulnerable environment restarts after finishing configuration.
 
 ## Parameters
 
