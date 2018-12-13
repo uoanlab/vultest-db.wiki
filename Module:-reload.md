@@ -9,6 +9,6 @@ Configure of restart
 
 ## Example
 ~~~
-# Case restart vulnerable environment
+# Case restarting vulnerable environment
 reload: true
 ~~~ 
