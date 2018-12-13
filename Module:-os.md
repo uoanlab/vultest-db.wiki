@@ -4,8 +4,8 @@ Configuration of OS
 ## Parameters
 |Parameter|Necessary|type|Description   |
 |:-------:|:-------:|:---|:-------------|
-|name|yes||Name of OS|
-|version|yes||Version of OS|
+|name|yes||Name of OS.|
+|version|yes||Version of OS.|
 
 ## Available OS
 |OS name|OS version|
