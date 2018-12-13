@@ -12,4 +12,4 @@ A file format is YAML.
 *  [[software|module: software]]
 *  [[setting|module: setting]]
 *  [[caution|module: caution]]
-*  report
+*  [[report|module: report]]
