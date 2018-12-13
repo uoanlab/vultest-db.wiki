@@ -2,7 +2,7 @@
 Configuration to create a vulnerable environment for a possible attack. <br>
 A file format is YAML.
 
-<img width="636" alt="config_env" src="https://user-images.githubusercontent.com/19908215/49932247-e5cde800-ff0b-11e8-881a-979d3c8a07b8.png">
+<img width="564" alt="2018-12-14 0 50 31" src="https://user-images.githubusercontent.com/19908215/49950055-6e637d00-ff3a-11e8-9cbe-a7b850a83e24.png">
 
 # All module
 *  [[cve|module: cve]]
