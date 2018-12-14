@@ -15,6 +15,9 @@ A configuration of option with Metasploit.
 |name|yes||Option of name.|
 |var|yes||Value to set.|
 
+## Note
+[[Vulnerable environmental machine|About vulnerable environmental machine]]
+
 ## Example
 ~~~
 # Case attack CVE-2016-4557
