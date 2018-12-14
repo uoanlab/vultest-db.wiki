@@ -4,7 +4,7 @@ Setting a user executes processing by the hand.
 ## Parameters
 |Parameter|Necessary|type|Description|
 |:-------:|:-------:|:--:|:----------|
-|type|yes|setup<br>start-up|setup: Setting vulnerable environment by the hand <br> start-up: Start up software by the hand with vulnerable environment|
+|type|yes|setup<br>start-up|`setup`: Setting vulnerable environment by the hand <br> `start-up`: Start up software by the hand with vulnerable environment|
 |msg|yes||Cotent of processing|
 
 ## Example
