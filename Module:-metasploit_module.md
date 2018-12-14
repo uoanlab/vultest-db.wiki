@@ -16,7 +16,7 @@ A configuration of option with Metasploit.
 |var|yes||Value to set.|
 
 ## Note
-[[Vulnerable environmental machine|About vulnerable environmental machine]]
+[[Vulnerable environmental machine|About vulnerable environment]]
 
 ## Example
 ~~~
