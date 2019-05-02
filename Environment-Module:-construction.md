@@ -44,22 +44,19 @@ user:
 # Parameter: vul_software
 ## Synopsis
 Vulnerable software to install with a vulnerable environment
-
 ## Parameters: Type of installation
 * apt
 * yum
 * gem
 * source
-
 ## Parameters: vulnerable software
 |Parameter|Necessary|type|Description|
 |:-------:|:-------:|:--:|:----------|
 |name|yes||Name of software.|
-|version|no||Version of software.<br> If `os_depend` is false, version is Necessary.|
+|version|no||Version of software.<br> If `os_depend` is false, the version is Necessary.|
 |user|no||User name for using vulnerable software|
 |configure_command|no||set configure command.|
-|src_dir|no||Path to install source code of the software. If you do not decide path, `src_dir` is false. <br> If `os_depend` is false, `src_dir` is Necessary.|
-
+|src_dir|no||Path to install source code of the software. If you do not decide the path, `src_dir` is false. <br> If `os_depend` is false, `src_dir` is Necessary.|
 ## Available software
 |Name of software|
 |:---------------|
@@ -69,9 +66,7 @@ Vulnerable software to install with a vulnerable environment
 |orientdb|
 |ruby|
 |rails|
-
 If you do not find software which you want to use, I hope that you send issue. I can increase the variety of software.
-
 ## Example
 ~~~
 gem:
@@ -79,3 +74,8 @@ gem:
     user: rails
     version: 4.2.6
 ~~~
+
+# Parameter: related_software
+## Synopsis
+Related software to install with a vulnerable environment<br>
+How to use in the same Parameter: vul_software
