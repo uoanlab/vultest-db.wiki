@@ -6,4 +6,4 @@ A file format is YAML.
 
 # All module
 *  [[cve|module: cve]]
-*  [[metasploit_module|module: metasploit_module]]
+*  [[metasploit_module|Attack Module: metasploit_module]]
