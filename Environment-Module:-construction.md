@@ -1,12 +1,17 @@
-# Parameter : os
+# Environment Module: construction
 ## Synopsis
-Configuration of OS
+Configuration of a vulnerable enviornment
+
 ## Parameters
+## Parameter : os
+### Synopsis
+Configuration of OS
+### Parameters
 |Parameter|Necessary|type|Description   |
 |:-------:|:-------:|:---|:-------------|
 |name|yes||Name of OS.|
 |version|yes||Version of OS.|
-## Available OS
+### Available OS
 |OS name|OS version|
 |:-----:|:--------:|
 |ubuntu|14.04.0|
@@ -20,36 +25,36 @@ Configuration of OS
 |ubuntu|16.04.4|
 |centos|6.5|
 |centos|6.8|
-## Example 
+### Example 
 ~~~
 os:
     name: centos
     version: 6.8
 ~~~
 
-# Parameter: user
-## Synopsis
+## Parameter: user
+### Synopsis
 Configuration of users for using system
-## Parameters
+### Parameters
 |Parameter|Necessary|type|Description   |
 |:-------:|:-------:|:---|:-------------|
 |name|no||User name.|
-## Example
+### Example
 ~~~
 user:
     - rails
     - gouser
 ~~~
 
-# Parameter: vul_software
-## Synopsis
+## Parameter: vul_software
+### Synopsis
 Vulnerable software to install with a vulnerable environment
-## Parameters: Type of installation
+### Parameters: Type of installation
 * apt
 * yum
 * gem
 * source
-## Parameters: vulnerable software
+### Parameters: vulnerable software
 |Parameter|Necessary|type|Description|
 |:-------:|:-------:|:--:|:----------|
 |name|yes||Name of software.|
@@ -57,7 +62,7 @@ Vulnerable software to install with a vulnerable environment
 |user|no||User name for using vulnerable software|
 |configure_command|no||set configure command.|
 |src_dir|no||Path to install source code of the software. If you do not decide the path, `src_dir` is false. <br> If `os_depend` is false, `src_dir` is Necessary.|
-## Available software
+### Available software
 |Name of software|
 |:---------------|
 |All apt pachage|
@@ -67,7 +72,7 @@ Vulnerable software to install with a vulnerable environment
 |ruby|
 |rails|
 If you do not find software which you want to use, I hope that you send issue. I can increase the variety of software.
-## Example
+### Example
 ~~~
 gem:
     name: rails
@@ -75,7 +80,39 @@ gem:
     version: 4.2.6
 ~~~
 
-# Parameter: related_software
-## Synopsis
+## Parameter: related_software
+### Synopsis
 Related software to install with a vulnerable environment<br>
 How to use in the same Parameter: vul_software
+
+## Parameter: content
+### Synopsis
+Setting a [[special configuration|special configuration]] to vulnerable environment.
+### Parameters: content
+|Parameter|Necessary|type|Description|
+|:-------:|:-------:|:--:|:--------|
+|content|yes||Path of special configuration.|
+### Example
+~~~
+#Case CVE-2015-3224
+content: content/CVE-2015-3224/rails
+~~~ 
+
+## Parameter: prepare
+### Synopsis
+Setting a user executes processing by the hand. 
+
+### Parameters: prepare
+|Parameter|Necessary|type|Description|
+|:-------:|:-------:|:--:|:----------|
+|msg|yes||Cotent of processing|
+
+### Example
+~~~
+# Startup OrientDB
+prepare:
+  msg:
+     - 'sudo su -'
+     - 'cd /usr/local/src/orientdb-community-2.2.20/bin'
+     - './server.sh'
+~~~ 
