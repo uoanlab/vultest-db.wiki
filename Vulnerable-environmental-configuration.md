@@ -8,3 +8,4 @@ A file format is YAML. <br>
 *  [[cve|Common Module: cve]]
 *  [[attack_vector|Environment Module: attack_vector]]
 *  [[reload|Environment Module: reload]]
+*  [[construction|Environment Module: construction]]
