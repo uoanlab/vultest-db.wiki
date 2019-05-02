@@ -54,7 +54,7 @@ Vulnerable software to install with a vulnerable environment
 * yum
 * gem
 * source
-### Parameters: vulnerable software
+### Parameters: Detail of vul_software
 |Parameter|Necessary|type|Description|
 |:-------:|:-------:|:--:|:----------|
 |name|yes||Name of software.|
@@ -84,8 +84,7 @@ gem:
 ### Synopsis
 Related software to install with a vulnerable environment<br>
 How to use in the same Parameter: vul_software
-
-## Parameter: content
+## Parameter
 ### Synopsis
 Setting a [[special configuration|special configuration]] to vulnerable environment.
 ### Parameters: content
@@ -101,12 +100,10 @@ content: content/CVE-2015-3224/rails
 ## Parameter: prepare
 ### Synopsis
 Setting a user executes processing by the hand. 
-
-### Parameters: prepare
+### Parameters
 |Parameter|Necessary|type|Description|
 |:-------:|:-------:|:--:|:----------|
 |msg|yes||Cotent of processing|
-
 ### Example
 ~~~
 # Startup OrientDB
@@ -116,3 +113,31 @@ prepare:
      - 'cd /usr/local/src/orientdb-community-2.2.20/bin'
      - './server.sh'
 ~~~ 
+
+## Example
+~~~
+# reference
+# https://www.exploit-db.com/exploits/44068
+
+cve: CVE-2017-11467
+attack_vector: remote
+
+construction:
+  os:
+    name: centos
+    version: 6.8
+  vul_software:
+    source:
+      name: orientdb
+      version: 2.2.20
+      src_dir: /usr/loacl/src
+  related_software:
+    yum:
+      - name: unzip
+      - name: java-1.8.0-openjdk.x86_64
+  prepare:
+    msg:
+      - 'sudo su -'
+      - 'cd /usr/local/src/orientdb-community-2.2.20/bin'
+      - './server.sh'
+~~~
