@@ -7,9 +7,3 @@ A file format is YAML.
 # All module
 *  [[cve|Common Module: cve]]
 *  [[attack_vector|module: attack_vector]]
-*  [[os|module: os]]
-*  [[reload|module: reload]]
-*  [[software|module: software]]
-*  [[setting|module: setting]]
-*  [[caution|module: caution]]
-*  [[report|module: report]]
