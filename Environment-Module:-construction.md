@@ -11,6 +11,7 @@ Configuration of OS
 |:-------:|:-------:|:---|:-------------|
 |name|yes||Name of OS.|
 |version|yes||Version of OS.|
+|vulnerability|no|||
 ### Available OS
 |OS name|OS version|
 |:-----:|:--------:|
@@ -30,6 +31,11 @@ Configuration of OS
 os:
     name: centos
     version: 6.8
+
+os:
+    name: ubuntu
+    version: 14.04.1
+    vulnerability: yes
 ~~~
 
 ## Parameter: user
