@@ -11,7 +11,7 @@ Configuration of OS
 |:-------:|:-------:|:---|:-------------|
 |name|yes||Name of OS.|
 |version|yes||Version of OS.|
-|vulnerability|no|true<br>false|If OS includes a vulnerability 'true'|
+|vulnerability|no|true<br>false|If OS includes a vulnerability `true`|
 ### Available OS
 |OS name|OS version|
 |:-----:|:--------:|
