@@ -55,11 +55,6 @@ user:
 ## Parameter: vul_software
 ### Synopsis
 Vulnerable software to install with a vulnerable environment
-### Parameters: Type of installation
-* apt
-* yum
-* gem
-* source
 ### Parameters: Detail of vul_software
 |Parameter|Necessary|type|Description|
 |:-------:|:-------:|:--:|:----------|
@@ -68,7 +63,7 @@ Vulnerable software to install with a vulnerable environment
 |method|yes|apt<br>yum<br>gem<br>source<br>|Installation method.|
 |user|no||User name for using vulnerable software.|
 |configure_command|no||Set configure command.|
-|src_dir|no||Path to install source code of the software. If you do not decide the path, `src_dir` is false. <br> If `os_depend` is false, `src_dir` is Necessary.|
+|src_dir|no||Path to install source code of the software. If `method` is `source`, `src_dir` is Necessary.|
 ### Available software
 |Name of software|
 |:---------------|
@@ -77,7 +72,8 @@ Vulnerable software to install with a vulnerable environment
 |apache-httpd|
 |orientdb|
 |ruby|
-|rails|
+|rails| <br>
+
 If you do not find software which you want to use, I hope that you send issue. I can increase the variety of software.
 ### Example
 ~~~
