@@ -64,23 +64,27 @@ Vulnerable software to install with a vulnerable environment
 |user|no||User name for using vulnerable software.|
 |configure_command|no||Set configure command.|
 |src_dir|no||Path to install source code of the software. If `method` is `source`, `src_dir` is Necessary.|
-### Available software
-|Name of software|
-|:---------------|
-|All apt pachage|
-|All yum pachage|
-|apache-httpd|
-|orientdb|
-|ruby|
-|rails| <br>
+### Available for Use Software
+#### apt 
+All softwares other than shell and kernel.
+#### yum
+All softwares other than shell and kernel.
+#### gem
+All softwares
+#### source
+* apache-httpd
+* orientdb
+* ruby <br>
 
 If you do not find software which you want to use, I hope that you send issue. I can increase the variety of software.
+
 ### Example
 ~~~
-gem:
+vul_software:
     name: rails
     user: rails
     version: 4.2.6
+    method: gem
 ~~~
 
 ## Parameter: related_software
