@@ -11,8 +11,8 @@ Configuration of OS
 |:-------:|:-------:|:---|:-------------|
 |name|yes||Name of OS.|
 |version|yes||Version of OS.|
-|vulnerability|no|true<br>false|If OS includes a vulnerability `true`|
-### Available OS
+|vulnerability|no|true<br>false|If OS includes a vulnerability `true`.|
+### Available for Use OS
 |OS name|OS version|
 |:-----:|:--------:|
 |ubuntu|14.04.0|
@@ -64,9 +64,10 @@ Vulnerable software to install with a vulnerable environment
 |Parameter|Necessary|type|Description|
 |:-------:|:-------:|:--:|:----------|
 |name|yes||Name of software.|
-|version|no||Version of software.<br> If `os_depend` is false, the version is Necessary.|
-|user|no||User name for using vulnerable software|
-|configure_command|no||set configure command.|
+|version|yes||Version of software.|
+|method|yes|apt<br>yum<br>gem<br>source<br>|Installation method.|
+|user|no||User name for using vulnerable software.|
+|configure_command|no||Set configure command.|
 |src_dir|no||Path to install source code of the software. If you do not decide the path, `src_dir` is false. <br> If `os_depend` is false, `src_dir` is Necessary.|
 ### Available software
 |Name of software|
