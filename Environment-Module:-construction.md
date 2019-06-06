@@ -12,7 +12,7 @@ Configuration of OS
 |name|yes||Name of OS.|
 |version|yes||Version of OS.|
 |vulnerability|no|true<br>false|If OS includes a vulnerability `true`.|
-|defalt_method|no|apt<br>yum<br>gem<br>source|Setting alias for install method.|
+|default_method|no|apt<br>yum<br>gem<br>source|Setting alias for install method.|
 
 ### Available for Use OS
 |OS name|OS version|
