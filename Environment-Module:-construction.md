@@ -12,6 +12,8 @@ Configuration of OS
 |name|yes||Name of OS.|
 |version|yes||Version of OS.|
 |vulnerability|no|true<br>false|If OS includes a vulnerability `true`.|
+|defalt_method|no|apt<br>yum<br>gem<br>source|Setting alias by install method.|
+
 ### Available for Use OS
 |OS name|OS version|
 |:-----:|:--------:|
@@ -36,6 +38,7 @@ os:
     name: ubuntu
     version: 14.04.1
     vulnerability: yes
+    default_method: apt
 ~~~
 
 ## Parameter: user
@@ -60,7 +63,7 @@ Vulnerable software to install with a vulnerable environment
 |:-------:|:-------:|:--:|:----------|
 |name|yes||Name of software.|
 |version|yes||Version of software.|
-|method|yes|apt<br>yum<br>gem<br>source<br>|Installation method.|
+|method|no|apt<br>yum<br>gem<br>source<br>|Installation method.<br> If `method` is false, `method` is `default_method`.|
 |user|no||User name for using vulnerable software.|
 |configure_command|no||Set configure command.|
 |src_dir|no||Path to install source code of the software. If `method` is `source`, `src_dir` is Necessary.|
@@ -133,17 +136,17 @@ construction:
   os:
     name: centos
     version: 6.8
+    default_method: source
   vul_software:
     name: orientdb
     version: 2.2.20
     src_dir: /usr/loacl/src
-    method: source
   related_software:
     - name: unzip
-      version: version: 6.0-5.el6
+      version: 6.0-5.el6
       method: yum
-    - name: java-1.8.0
-      version: openjdk.x86_64
+    - name: java
+      version: 1.8.0-openjdk.x86_64
       method: yum
   prepare:
     msg:
