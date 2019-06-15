@@ -19,6 +19,13 @@ The database includes triples:
 * exploit code to attack the vulnerability
 
 
+We provide several ready-to-use configurations.
+However, 
+to make a good ecosystem, we believe that open and trustworthy data play important role for the purpose.
+That is, community efforts are essential and expected.
+
+
+
 ## User guide
 * [[Configuration of vulnerable environment]]
 * [[Command reference]]
