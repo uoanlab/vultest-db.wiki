@@ -111,30 +111,24 @@ vul_software:
 
 
 ### Parameter: related_software
-Related software packages to be installed.
-In addition to the sub-parameters, the same ones of "vul_software",
+A list of related software packages to be installed.
+In addition to the same sub-parameters as "vul_software",
 the following sub-parameter is available.
 
 
-***
-
-## Tailored configuration
-More complex environment might be configured using Ansible.
-Any requests for ready-to-test environments are welcome.
-
-
-### Parameter: content
+### Sub-parameter: content
 |Parameter|Essential|Value|Description|
 |:-------:|:-------:|:--:|:--------|
 |content|yes|string|Path to the special configuration.|
 
-#### Examples
+
+#### Example
 ~~~
 content: content/CVE-2015-3224/rails
 ~~~ 
 
 
-## Parameter: prepare
+### Sub-parameter: prepare
 Specific commands to be executed.
 
 ### Sub-parameters
@@ -150,6 +144,12 @@ prepare:
      - 'cd /usr/local/src/orientdb-community-2.2.20/bin'
      - './server.sh'
 ~~~ 
+
+
+## Tailored configuration
+More complex environment might be configured using Ansible.
+Any requests for ready-to-test environments are welcome.
+
 
 
 ***
