@@ -1,6 +1,7 @@
 ## Overview
 
-The aim of this product is to facilitate vulnerability testing 
+The aim of [vultest tool](https://github.com/uoanlab/vultest) 
+is to facilitate vulnerability testing 
 through automatic setup and configurations of vulnerable environments.
 A vulnerable environment includes a base OS, vulnerable software and related software components, 
 and other resources like applications data.
