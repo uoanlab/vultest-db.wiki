@@ -3,8 +3,10 @@ A configuration of attack environment is described in a
 [YAML](https://en.wikipedia.org/wiki/YAML) file.
 
 
-# Example
-<img width="576" alt="2018-12-14 16 21 48" src="https://user-images.githubusercontent.com/19908215/49989062-64825e00-ffbc-11e8-917b-87c22bfcd419.png">
+# Default configuration
+* defult username: vagrant
+* Password of defult user: vagrant
+* IP address: 192.168.33.10
 
 
 # Modules
@@ -53,4 +55,7 @@ metasploit_module:
         var: linux/x86/meterpreter/reverse_tcp
 ~~~
 
+
+# Example
+<img width="576" alt="2018-12-14 16 21 48" src="https://user-images.githubusercontent.com/19908215/49989062-64825e00-ffbc-11e8-917b-87c22bfcd419.png">
 
