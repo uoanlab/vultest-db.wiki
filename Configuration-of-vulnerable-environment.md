@@ -7,9 +7,14 @@ A configuration of vulnerable environment is described in a
 ![configuration file CVE-2015-3224](https://user-images.githubusercontent.com/19908215/59012230-ef5c5b00-8871-11e9-81d6-832becd9b382.png)
 
 
+***
+# Default host configuration
+* username: vagrant
+* password of defult user: vagrant
+* IP address: 192.168.33.10
+
 
 ***
-
 # Modules
 
 |Module|Essential|Value|Description|
