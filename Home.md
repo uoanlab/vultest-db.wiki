@@ -30,10 +30,3 @@ That is, community efforts are essential and expected.
 * [[Configuration of vulnerable environment]]
 * [[Configuration of attack environment]]
 
-
-***
-
-# vultest-db
-* [[Vulnerable environmental configuration|vulnerable environmental configuration]] 
-* [[Configuration of attack|Configuration of attack]]
-* [[Vulnerable environmental machine|About vulnerable environment]]
