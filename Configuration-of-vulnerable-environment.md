@@ -67,7 +67,7 @@ os:
 
 
 ### Parameter: user
-User name to be used.
+User name to be used to install and execute the software.
 
 ### Sub-parameters
 |Parameter|Essential|Value|Description   |
@@ -79,7 +79,6 @@ User name to be used.
 ~~~
 user:
     - rails
-    - gouser
 ~~~
 
 
