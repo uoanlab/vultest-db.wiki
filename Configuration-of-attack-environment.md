@@ -3,12 +3,14 @@ A configuration of attack environment is described in a
 [YAML](https://en.wikipedia.org/wiki/YAML) file.
 
 
-# Default configuration
+***
+# Default host configuration
 * defult username: vagrant
 * Password of defult user: vagrant
 * IP address: 192.168.33.10
 
 
+***
 # Modules
 |Module|Essential|Value|Description|
 |:-------:|:-------:|:--:|:--------|
