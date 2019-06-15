@@ -15,15 +15,20 @@ A configuration of attack environment is described in a
 |Module|Essential|Value|Description|
 |:-------:|:-------:|:--:|:--------|
 |cve|yes|CVE ID|The vulnerability, as CVE ID, to be configured and tested.|
-|metasploit_module|yes|-|Configuration for the Metasploit.|
+|metasploit_module|yes|-|A list of the Metasploit modules.|
 
 
 ## metasploit_module
 |Parameter|Essential|Value|Description|
 |:-------:|:-------:|:--:|:----------|
-|module_type|yes|{auxiliary, exploit, payload, post, encoder, nop}|Type of the Metasploit module. Run `exploit` at the end.|
+|module_type|yes|{auxiliary, exploit, payload, post, encoder, nop}|Type of the Metasploit module.|
 |module_name|yes|string|Name of the Metasploit module.|
 |option|no|-|A list of name-value pairs for Metasploit module options.|
+
+
+### Restrictions
+- The `module_type` of the last Metasploit module must be `exploit`.
+
 
 
 ***
