@@ -11,13 +11,8 @@ A configuration of vulnerable environment is described in a
 ***
 
 # Modules
-*  [[cve|Common Module: cve]]
-*  [[attack_vector|Environment Module: attack_vector]]
-*  [[reload|Environment Module: reload]]
-*  [[construction|Environment Module: construction]]
 
-
-|Parameter|Essential|Value|Description|
+|Module|Essential|Value|Description|
 |:-------:|:-------:|:--:|:--------|
 |cve|yes|CVE ID|The vulnerability, as CVE ID, to be configured and tested.|
 |attack_vector|yes|local or remote|How the vulnerability may be exploited.|
@@ -25,8 +20,9 @@ A configuration of vulnerable environment is described in a
 |construction|yes|see below|Base OS, vulnerable software, and related components.|
 
 
-## "construction" module
-This module has nested components.
+## Module: construction
+This module describes how to setup the vulnerable environment.
+It has nested parameters.
 
 
 ### Parameter: os
@@ -105,7 +101,7 @@ Vulnerable software to be installed and tested.
 * The "source" method is used for some packages in the ready-to-use configurations: apache-httpd, orientdb, and ruby.
 
 
-### Examples
+### Example
 ~~~
 vul_software:
     name: rails
@@ -124,7 +120,8 @@ the following sub-parameter is available.
 ***
 
 ## Tailored configuration
-Setting a [[special configuration|special configuration]] to vulnerable environment.
+More complex environment might be configured using Ansible.
+Any requests for ready-to-test environments are welcome.
 
 
 ### Parameter: content
@@ -188,4 +185,3 @@ construction:
       - 'cd /usr/local/src/orientdb-community-2.2.20/bin'
       - './server.sh'
 ~~~
-
