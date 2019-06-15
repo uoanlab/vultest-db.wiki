@@ -62,7 +62,9 @@ Configuration of the base OS.
 os:
     name: centos
     version: 6.8
+~~~
 
+~~~
 os:
     name: ubuntu
     version: 14.04.1
@@ -88,7 +90,7 @@ user:
 
 
 ## Parameter: vul_software
-Vulnerable software to be installed and tested.
+The vulnerable software to be installed and tested.
 
 ### Sub-parameters
 |Parameter|Essential|value|Description|
