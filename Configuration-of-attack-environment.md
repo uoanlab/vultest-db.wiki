@@ -18,6 +18,13 @@ A configuration of attack environment is described in a
 |metasploit_module|yes|-|Configuration for the Metasploit.|
 
 
+## metasploit_module
+|Parameter|Essential|Value|Description|
+|:-------:|:-------:|:--:|:----------|
+|module_type|yes|{auxiliary, exploit, payload, post, encoder, nop}|Type of the Metasploit module. Run `exploit` at the end.|
+|module_name|yes|string|Name of the Metasploit module.|
+|option|no|-|A list of name-value pairs for Metasploit module options.|
+
 
 ***
 
