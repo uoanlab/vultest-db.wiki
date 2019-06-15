@@ -28,6 +28,7 @@ That is, community efforts are essential and expected.
 
 ## User guide
 * [[Configuration of vulnerable environment]]
+* [[Configuration of attack environment]]
 
 
 ***
