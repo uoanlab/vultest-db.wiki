@@ -97,10 +97,10 @@ The vulnerable software to be installed and tested.
 |:-------:|:-------:|:--:|:----------|
 |name|yes|string|Name of the software.|
 |version|yes|string|Version of the software.|
-|method|no|{apt, yum, gem, source}|Installation method. If it is not specified, "os/default_method" is used.|
+|method|no|{apt, yum, gem, source}|Installation method. If it is not specified, `os/default_method` is used.|
 |user|no|string|User name for using vulnerable software.|
 |configure_command|no|string|Command to be used for configuration.|
-|src_dir|no|string|Path to install the software from source. If "method" is "source", this parameter is necessary.|
+|src_dir|no|string|Path to install the software from source. If `method` is `source`, this parameter is necessary.|
 
 ### Restrictions
 * The "apt" and "yum" methods can NOT be used for shell and kernel packages.
