@@ -12,8 +12,9 @@ To facilitate automatic vulnerability testing, we need to implement the followin
 application resources
 3. Preparation of the exploit code or tool to test the vulnerability
 
-This configuration database ensures that the above features are executed exactly and repeatedly. 
-The database includes triples: 
+This configuration database, [vultest-db](https://github.com/uoanlab/vultest), 
+ensures that the above features are executed exactly and repeatedly. 
+The database includes three kinds of information: 
 * vulnerability information
 * knowledge of the vulnerable environment
 * exploit code to attack the vulnerability
@@ -21,7 +22,8 @@ The database includes triples:
 
 We provide several ready-to-use configurations.
 However, 
-to make a good ecosystem, we believe that open and trustworthy data play important role for the purpose.
+to make a good ecosystem, we believe that open and trustworthy data 
+play important role for the purpose.
 That is, community efforts are essential and expected.
 
 
@@ -29,4 +31,3 @@ That is, community efforts are essential and expected.
 ## User guide
 * [[Configuration of vulnerable environment]]
 * [[Configuration of attack environment]]
-
