@@ -104,7 +104,7 @@ The vulnerable software to be installed and tested.
 
 ### Restrictions
 * The "apt" and "yum" methods can NOT be used for shell and kernel packages.
-* The "source" method is used for some packages in the ready-to-use configurations: apache-httpd, orientdb, and ruby.
+* The "source" method is used for some packages in the ready-to-use configurations: apache-httpd, bash, orientdb, and ruby.
 
 
 ### Example
