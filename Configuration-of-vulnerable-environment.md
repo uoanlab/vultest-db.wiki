@@ -53,8 +53,15 @@ Configuration of the base OS.
 |ubuntu|16.04.2|
 |ubuntu|16.04.3|
 |ubuntu|16.04.4|
+|ubuntu|18.04.0|
+|ubuntu|18.04.1|
 |centos|6.5|
 |centos|6.8|
+|centos|7.0|
+|centos|7.1|
+|centos|7.2|
+|centos|7.3|
+|centos|7.4|
 
 
 ### Examples
