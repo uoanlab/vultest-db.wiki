@@ -126,8 +126,16 @@ vul_software:
 
 ### Parameter: related_software
 A list of related software packages to be installed.
-In addition to the same sub-parameters as "vul_software",
-the following sub-parameter is available.
+
+### Sub-parameters
+|Parameter|Essential|value|Description|
+|:-------:|:-------:|:--:|:----------|
+|name|yes|string|Name of the software.|
+|version|no|string|Version of the software. If it is not specified, versrsion is latest in repository.|
+|method|no|{apt, yum, gem, source}|Installation method. If it is not specified, `os/default_method` is used.|
+|user|no|string|User name for using vulnerable software.|
+|configure_command|no|string|Command to be used for configuration.|
+|src_dir|no|string|Path to install the software from source. If `method` is `source`, this parameter is necessary.|
 
 
 ### Sub-parameter: content
