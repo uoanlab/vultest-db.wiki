@@ -149,6 +149,18 @@ A list of related software packages to be installed.
 content: content/CVE-2015-3224/rails
 ~~~ 
 
+## Sub-parameter: services
+|Parameter|Essential|Value|Description|
+|:-------:|:-------:|:--:|:--------|
+|content|yes|list|List of service names you want to start.|
+
+
+#### Example
+~~~
+services: 
+    - httpd
+~~~ 
+
 
 ### Sub-parameter: prepare
 Specific commands to be executed.
@@ -205,4 +217,29 @@ construction:
       - 'sudo su -'
       - 'cd /usr/local/src/orientdb-community-2.2.20/bin'
       - './server.sh'
+~~~
+
+~~~
+cve: CVE-2014-6271
+attack_vector: remote
+
+reload: true
+construction:
+  os:
+    name: centos
+    version: 6.5
+    default_method: yum
+  vul_software:
+    name: bash
+    version: 4.3.20
+    method: source
+  related_software:
+    - name: gcc
+    - name: make
+    - name: pcre
+    - name: wget
+    - name: httpd
+  services:
+    - httpd
+  content: content/CVE-2014-6271/yum-httpd
 ~~~
