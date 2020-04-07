@@ -165,12 +165,12 @@ services:
 
 
 ### Sub-parameter: prepare
-Specific commands to be executed.
+Specific commands to be executed for the setup.
 
 ### Sub-parameters
 |Parameter|Essential|Value|Description|
 |:-------:|:-------:|:--:|:----------|
-|msg|yes|string|A sequence of execution commands.|
+|msg|yes|string|Sequence of commands.|
 
 ### Example, as an example of OrientDB to start up
 ~~~
