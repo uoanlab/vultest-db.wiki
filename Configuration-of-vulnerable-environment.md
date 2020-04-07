@@ -150,10 +150,11 @@ content: content/CVE-2015-3224/rails
 ~~~ 
 
 ### Sub-parameter: services
-This is a list of software that is started by the service command.
+A list of services (daemon or background processes) to be started.
+
 |Parameter|Essential|Value|Description|
 |:-------:|:-------:|:--:|:--------|
-|services|yes|list|List of service names you want to start.|
+|services|yes|list|List of service names to be started.|
 
 
 #### Example
