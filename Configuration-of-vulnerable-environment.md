@@ -190,7 +190,7 @@ Any requests for ready-to-test environments are welcome.
 
 ***
 
-## Example
+## Examples
 ~~~
 # reference
 # https://www.exploit-db.com/exploits/44068
