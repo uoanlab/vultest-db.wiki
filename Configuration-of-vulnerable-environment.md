@@ -131,7 +131,7 @@ A list of related software packages to be installed.
 |Parameter|Essential|value|Description|
 |:-------:|:-------:|:--:|:----------|
 |name|yes|string|Name of the software.|
-|version|no|string|Version of the software. If it is not specified, versrsion is latest in repository.|
+|version|no|string|Version of the software. When it is omitted, it means the "latest" version.|
 |method|no|{apt, yum, gem, source}|Installation method. If it is not specified, `os/default_method` is used.|
 |user|no|string|User name for using vulnerable software.|
 |configure_command|no|string|Command to be used for configuration.|
