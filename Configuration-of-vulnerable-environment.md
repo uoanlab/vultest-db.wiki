@@ -11,7 +11,7 @@ A configuration of vulnerable environment is described in a
 # Default host configuration
 * username: vagrant
 * password of defult user: vagrant
-* IP address: 192.168.33.10
+* IP address: 192.168.177.177
 
 
 ***
